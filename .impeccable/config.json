@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-11-26T16:57:48.691Z",
+        "reason": "user asked to match their N8 Studios reference site, which uses orange-pink gradient stats/headline"
+      }
+    ]
+  }
+}
