@@ -1,7 +1,17 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Serve complete studio documents so the page-transition runtime owns navigation.
+  async rewrites() {
+    return {
+      beforeFiles: ["index", "about", "work", "contact"].map((page) => ({
+        source: page === "index" ? "/" : `/${page}`,
+        destination: `/studio-pages/${page}.html`,
+      })),
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

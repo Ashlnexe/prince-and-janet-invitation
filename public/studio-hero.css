@@ -1,0 +1,60 @@
+.hero_home_heading .split-line-mask {
+  /* Let tall glyphs clear the tight display leading during the reveal. */
+  overflow-clip-margin: .14em;
+}
+
+.n8-video-placeholder {
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  background: var(--black-400);
+}
+
+.n8-video-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.n8-video-placeholder figcaption {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  padding: .4rem .65rem;
+  background: #151412;
+  color: #fff;
+}
+
+.services_home_ink {
+  display: none;
+}
+
+@media (hover: hover) and (min-width: 992px) {
+  .services_home_content {
+    isolation: isolate;
+  }
+
+  .services_home_services {
+    z-index: 1;
+    mix-blend-mode: normal;
+  }
+
+  .services_home_heading.text-style-h2 {
+    mix-blend-mode: normal;
+  }
+
+  /* Only this copy of the lettering blends with the moving photograph. */
+  .services_home_ink {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    user-select: none;
+    clip-path: inset(100%);
+    mix-blend-mode: difference;
+  }
+
+  .services_home_ink .services_home_heading {
+    color: white;
+  }
+}
