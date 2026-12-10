@@ -3,27 +3,6 @@
   overflow-clip-margin: .14em;
 }
 
-.n8-video-placeholder {
-  margin: 0;
-  aspect-ratio: 16 / 9;
-  background: var(--black-400);
-}
-
-.n8-video-placeholder img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.n8-video-placeholder figcaption {
-  position: absolute;
-  bottom: 1rem;
-  left: 1rem;
-  padding: .4rem .65rem;
-  background: #151412;
-  color: #fff;
-}
-
 .services_home_ink {
   display: none;
 }
