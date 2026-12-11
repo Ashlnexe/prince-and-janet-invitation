@@ -1,0 +1,163 @@
+.invitation {
+  --ivory: #f2e6d5;
+  --wine: #4c1012;
+  color: var(--ivory);
+  background: var(--wine);
+  font-family: "Times New Roman", Times, serif;
+  text-align: center;
+  overflow: clip;
+}
+.invitation img { display: block; height: auto; }
+.invitation button { font: inherit; cursor: pointer; }
+.invitation :is(a, button, input, textarea):focus-visible { outline: 2px solid #b89b74; outline-offset: 5px; }
+.accessible-copy {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap; margin: 0;
+}
+.lake {
+  position: relative;
+  aspect-ratio: 1588 / 1256;
+  background: #171814 url("/wedding/swan-lake.webp") center / 100% 100% no-repeat;
+  isolation: isolate;
+}
+.dateline, .lake-message, .signoff, .return-link, .invitation .address-button {
+  text-transform: uppercase;
+}
+.dateline { letter-spacing: .14em; font-size: 1.55vw; line-height: 1.55; }
+.dateline span, .dateline time { display: block; }
+.lake-date, .lake-message {
+  position: absolute; width: 100%; left: 0;
+  text-shadow: 0 1px 5px #16100b90;
+}
+.lake-date { top: 7.9%; }
+.lake-message { top: 86.35%; font-size: 1.57vw; line-height: 1.42; letter-spacing: .065em; }
+.stationery {
+  display: block; position: absolute; width: 40.1763%; left: 29.9118%;
+  top: 18.71%; aspect-ratio: 638 / 765; isolation: isolate;
+}
+.stationery img { width: 100%; position: absolute; inset: 0 auto auto 0; }
+.paper-layers { position: absolute; inset: 0; overflow: clip; perspective: 1100px; pointer-events: none; }
+.stationery[data-open="false"] { transform: translateY(-16%); }
+.stationery { transition: transform 1.7s cubic-bezier(.22,.7,.2,1); }
+.envelope-lining, .folded-flap { position: absolute; top: 41%; left: .35%; width: 99.3%; }
+.envelope-lining { height: 58.4%; background: linear-gradient(155deg,#bdab91,#ebdfcc 60%); z-index: 0; }
+.folded-flap {
+  height: 31%; z-index: 4; transform-origin: 50% 0;
+  background: linear-gradient(165deg,#fbf3e64d,#a99b8533), url("/wedding/paper.webp");
+  clip-path: polygon(0 0,100% 0,55% 95%,52% 98%,50% 99%,48% 98%,45% 95%);
+}
+.stationery[data-open="true"] .folded-flap { transform: rotateX(178deg); z-index: 1; opacity: 0; }
+.lace { z-index: 2; }
+.stationery[data-open="false"] .lace { visibility: hidden; transform: translateY(90%) scale(.94); }
+.envelope { z-index: 3; }
+.open-envelope, .envelope-link { position: absolute; inset: 41% 0 0; border: 0; padding: 0; background: transparent; }
+.envelope-link { inset: 0; }
+.details-caption {
+  position: absolute; top: 74%; left: 50%; translate: -50% 0;
+  white-space: nowrap; color: var(--wine); font-size: clamp(1rem, 1.25vw, 1.4rem);
+  font-style: italic; text-decoration: underline; text-underline-offset: .22em;
+}
+.tap-prompt {
+  position: absolute; top: calc(100% + 16px); left: 50%; translate: -50% 0;
+  color: var(--ivory); white-space: nowrap; font-style: italic; letter-spacing: .04em;
+  font-size: clamp(15px,1.5vw,22px); text-shadow: 0 1px 5px #120d08;
+  background: #201b15d9; border: 1px solid #ede1c951; padding: .45em 1.15em;
+}
+.wedding-countdown {
+  display: flex; justify-content: center; margin-top: clamp(18px,2vw,36px);
+  border-block: 1px solid #d3b68b55; padding-block: 13px;
+}
+.wedding-countdown span { min-width: clamp(61px,6.2vw,112px); font-size: clamp(9px,.7vw,13px); text-transform: uppercase; letter-spacing: .12em; }
+.wedding-countdown span + span { border-left: 1px solid #d3b68b44; }
+.wedding-countdown strong { display: block; font-variant-numeric: tabular-nums; font-size: clamp(22px,2.1vw,37px); font-weight: normal; letter-spacing: 0; }
+@media (min-width: 641px) and (min-aspect-ratio: 3/2) {
+  .lake { height: max(520px,100svh); aspect-ratio: auto; container-type: size; }
+  .stationery { width: min(40.18vw,55cqh); left: 50%; translate: -50% 0; }
+  .lake-date { top: 5%; font-size: clamp(15px,2.65cqh,24px); }
+  .lake-message { top: 89%; font-size: clamp(14px,2.3cqh,22px); }
+}
+.formal {
+  position: relative; display: flex; flex-direction: column; align-items: center;
+  padding: 7.7vw 1rem 8vw; background: var(--wine);
+}
+.formal-date { line-height: 1.45; }
+.portrait { width: 16.94vw; margin-top: 2.83vw; filter: drop-shadow(0 .2vw .18vw #26050640); }
+.formal h2 { margin: 1.78vw 0 0; }
+.formal h2 img { width: 23.3vw; }
+.address-note { margin-top: 2.47vw; font-size: max(1rem, 1.45vw); line-height: 1.24; font-style: italic; }
+.invitation .address-button {
+  display: inline-flex; align-items: center; justify-content: center; border: 1px solid #a99d7b55;
+  background: #706954; color: #fff8e8; min-height: 44px; border-radius: 0;
+  padding: 1.3vw 1.55vw; margin-top: 1.4vw; font-size: max(1rem, 1.3vw); letter-spacing: .14em;
+  box-shadow: 0 3px 8px #25070440; transition: background .25s, transform .25s;
+}
+.invitation .address-button:hover { background: #5b5644; transform: translateY(-2px); }
+.invitation .farewell {
+  display: flex; flex-direction: column; align-items: center;
+  background: #33342a url("/wedding/countryside.webp") center / cover no-repeat;
+  padding: 3.35vw 1rem 1.4vw;
+}
+.monogram { width: 6.55vw; }
+.farewell-message { font-size: 1.4vw; line-height: 1.45; font-style: italic; text-shadow: 0 1px 4px #241b14; }
+.signoff { margin-top: 3.85vw; font-size: 1.16vw; letter-spacing: .14em; }
+.signature { width: 27.96vw; margin-top: 1.35vw; }
+.return-link {
+  display: inline-flex; min-height: 44px; align-items: center; gap: .45em;
+  margin-top: 2.35vw; font-size: 1.07vw; letter-spacing: .15em;
+}
+.return-link:hover { text-decoration: underline; text-underline-offset: 5px; }
+@media (prefers-reduced-motion: no-preference) {
+  .stationery[data-open="true"] .folded-flap { animation: open-flap 1.65s ease-in-out both; }
+  .stationery[data-open="true"] .lace { animation: draw-card 1.7s .65s cubic-bezier(.22,.7,.2,1) both; }
+  .tap-prompt { animation: ink-appear .9s ease-out both; }
+  .details-caption { animation: caption-reveal .35s 2s both; }
+  .lake-date, .lake-message { animation: ink-appear 1.2s ease-out both; }
+  @supports (animation-timeline: view()) {
+    .portrait { animation: settle-photo linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+    .signature { animation: signature-appear linear both; animation-timeline: view(); animation-range: entry 0% entry 95%; }
+  }
+}
+@keyframes open-flap {
+  0% { transform: rotateX(0); z-index: 4; opacity: 1; }
+  49% { z-index: 4; }
+  50% { transform: rotateX(90deg); z-index: 1; }
+  80% { opacity: 1; }
+  100% { transform: rotateX(178deg); z-index: 1; opacity: 0; }
+}
+@keyframes draw-card {
+  0% { transform: translateY(90%) scale(.94); }
+  78% { transform: translateY(-1%) scale(1); }
+  100% { transform: none; }
+}
+@keyframes ink-appear { from { opacity: .2; } to { opacity: 1; } }
+@keyframes caption-reveal { from { opacity: 0; } to { opacity: 1; } }
+@keyframes signature-appear { from { opacity: .8; } to { opacity: 1; } }
+@keyframes settle-photo { from { transform: translateY(16px) rotate(7deg); } to { transform: none; } }
+@media (max-width: 640px) {
+  .lake { aspect-ratio: auto; height: clamp(560px, 155vw, 810px); background-size: auto 100%; }
+  .lake::before {
+    content: ""; position: absolute; inset: auto 0 0; aspect-ratio: 1588 / 1256;
+    background: url("/wedding/swan-lake.webp") center bottom / cover;
+    mask-image: linear-gradient(to bottom, transparent, black 28%);
+  }
+  .lake-date { top: 8.1%; }
+  .dateline { font-size: clamp(14px, 3.15vw, 18px); line-height: 1.55; }
+  .stationery { width: min(77%, 402px); top: 50%; left: 50%; translate: -50% -48%; }
+  .lake-message { top: auto; bottom: 8%; padding-inline: 12px; font-size: clamp(13px, 3.2vw, 17px); line-height: 1.55; }
+  .formal { padding: 64px 18px 70px; }
+  .portrait { width: clamp(148px, 38vw, 198px); margin-top: 28px; }
+  .formal h2 { margin-top: 22px; }
+  .formal h2 img { width: clamp(214px, 52vw, 275px); }
+  .address-note { font-size: 17px; margin-top: 26px; line-height: 1.4; }
+  .invitation .address-button { padding: 14px 21px; margin-top: 17px; }
+  .invitation .farewell { padding: 32px 16px 16px; }
+  .monogram { width: 60px; }
+  .farewell-message { margin-top: 4px; font-size: 16px; }
+  .signoff { margin-top: 34px; font-size: 12px; }
+  .signature { width: min(244px, 72vw); margin-top: 10px; }
+  .return-link { font-size: 11px; margin-top: 23px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.invitation) { scroll-behavior: auto; }
+  .invitation *, .invitation *::before, .invitation *::after { transition: none; animation: none; }
+}

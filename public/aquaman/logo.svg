@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128">
+  <title>Aquaman H₂O Supply Chain</title>
+  <g fill="none" stroke="#192449" stroke-width="12" transform="translate(7 6)">
+    <path d="M0 62V29C0-2 47-2 47 29V62M0 40H47"/>
+    <path d="M139 47C153 23 136 4 115 4C94 4 73 15 73 36C73 55 88 66 109 63"/>
+    <path d="M148 4V38C148 73 195 71 195 38V4" transform="translate(8)"/>
+    <path d="M215 44V30C215 0 263 0 263 30V39"/>
+    <path d="M284 49V31C284 4 317 3 317 29V68M317 29C317 4 351 4 351 29V68"/>
+    <path d="M372 68V32C372 0 419 0 419 32V68M372 46H419"/>
+    <path d="M440 68V32C440 0 487 0 487 32V68"/>
+  </g>
+  <path fill="#192449" d="M89 48C116 45 124 57 141 66C162 78 181 78 204 65C224 54 246 43 266 48C281 51 291 60 297 70C275 56 253 57 232 68C209 79 193 91 168 90C139 90 128 75 111 62C104 56 96 51 89 48Z"/>
+  <text x="250" y="123" text-anchor="middle" fill="#192449" font-family="Arial, sans-serif" font-size="23" letter-spacing="3.5"><tspan fill="#23638d">H₂O</tspan> SUPPLY CHAIN</text>
+</svg>
